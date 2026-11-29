@@ -108,3 +108,10 @@ git -C cronet-go-lib sparse-checkout set --no-cone /lib/windows_amd64/libcronet.
 git -C cronet-go-lib fetch --depth=1 --filter=blob:none origin "$CRONET_GO_VERSION"
 git -C cronet-go-lib checkout FETCH_HEAD
 ```
+
+
+---
+
+## Project overview page
+
+A responsive HTML project overview is available in [project.html](./project.html). This file is separate from the original application and source code.
